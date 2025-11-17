@@ -1,0 +1,90 @@
+id_ed25519.pub
+
+
+DANILO@DESKTOP-AGES56A MINGW64 ~
+$ cd documents
+
+DANILO@DESKTOP-AGES56A MINGW64 ~/documents
+$ pwd
+/c/Users/DANILO/documents
+
+DANILO@DESKTOP-AGES56A MINGW64 ~/documents
+$ cd PremierProjet
+
+DANILO@DESKTOP-AGES56A MINGW64 ~/documents/PremierProjet (master)
+$ pwd
+/c/Users/DANILO/documents/PremierProjet
+
+DANILO@DESKTOP-AGES56A MINGW64 ~/documents/PremierProjet (master)
+$ touch index.html
+
+DANILO@DESKTOP-AGES56A MINGW64 ~/documents/PremierProjet (master)
+$ git status
+On branch master
+
+No commits yet
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        index.html
+
+nothing added to commit but untracked files present (use "git add" to tr
+ack)
+
+DANILO@DESKTOP-AGES56A MINGW64 ~/documents/PremierProjet (master)
+$ git add index.html
+
+DANILO@DESKTOP-AGES56A MINGW64 ~/documents/PremierProjet (master)
+$ git status
+On branch master
+
+No commits yet
+
+Changes to be committed:
+  (use "git rm --cached <file>..." to unstage)
+        new file:   index.html
+
+
+DANILO@DESKTOP-AGES56A MINGW64 ~/documents/PremierProjet (master)
+$ git commit -m "Ajout du fichier index.html"
+[master (root-commit) c4ea90f] Ajout du fichier index.html
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+ create mode 100644 index.html
+
+DANILO@DESKTOP-AGES56A MINGW64 ~/documents/PremierProjet (master)
+$ git add index.html style.css
+
+DANILO@DESKTOP-AGES56A MINGW64 ~/documents/PremierProjet (master)
+$ git commit -m "Ajout des fichiers html et css de base"
+[master 12bb3f1] Ajout des fichiers html et css de base
+ 2 files changed, 13 insertions(+)
+ create mode 100644 style.css
+
+DANILO@DESKTOP-AGES56A MINGW64 ~/documents/PremierProjet (master)
+$ ssh-keygen -t ed25519 -C "daniloskp36@gmail.com"
+Generating public/private ed25519 key pair.
+Enter file in which to save the key (/c/Users/DANILO/.ssh/id_ed25519):
+Created directory '/c/Users/DANILO/.ssh'.
+Enter passphrase for "/c/Users/DANILO/.ssh/id_ed25519" (empty for no passphrase):
+Enter same passphrase again:
+Your identification has been saved in /c/Users/DANILO/.ssh/id_ed25519
+Your public key has been saved in /c/Users/DANILO/.ssh/id_ed25519.pub
+The key fingerprint is:
+SHA256:S5SVLdFcpfbZutFK/4cshdsDloGbmxm+yg7afDfOAgo daniloskp36@gmail.com
+The key's randomart image is:
++--[ED25519 256]--+
+|          o* ....|
+|         oo +  . |
+|        o  o  o  |
+|       .  . .. .o|
+|        S  o + .o|
+|  E   .. .+ = .o |
+|   . ..... * *+..|
+|    .+ oo.B o.==.|
+|    . oo+=+o .o.=|
++----[SHA256]-----+
+
+
+DANILO@DESKTOP-AGES56A MINGW64 ~/documents/PremierProjet (master)
+$ cat ~/.ssh/id_ed25519.pub | clip
+
